@@ -36,7 +36,7 @@ print(format_report(report))
 - **Truncation**: Returns max 1000 changes.
 - **Numeric Tolerance**: `rel_tol` parameter controls `math.isclose` behavior.
 
-## Why not <best-known alternative>?
+## Why not an existing alternative?
 
 Existing tools like `difflib` are line-based and cannot detect semantic changes across reworded prose. `deepdiff` supports JSON diffs but provides no specialized mode for prose, sentence alignment, or numeric pairing, which are critical for evaluating LLM outputs.
 
