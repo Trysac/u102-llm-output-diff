@@ -1,6 +1,6 @@
 # llm-output-diff
 
-![Build](https://github.com/u102-llm-output-diff/actions/workflows/ci.yml/badge.svg)
+[![CI](https://github.com/Trysac/u102-llm-output-diff/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u102-llm-output-diff/actions/workflows/ci.yml)
 
 Diff two LLM outputs by JSON field, number and claim: RFC 6901 paths for structured replies, aligned sentences with changed numbers for prose.
 
